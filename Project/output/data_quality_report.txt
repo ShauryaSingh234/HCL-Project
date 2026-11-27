@@ -1,0 +1,13 @@
+Orders loaded: 6000
+Returns loaded: 674
+Duplicate order rows: 0
+Duplicate return rows: 0
+Null values in orders: 0
+Null values in returns: 0
+Orphan returns (no matching order): 40
+Returns dated before order date: 0
+Order lines returned more than once: 33
+Partial returns (return qty < order qty): 36
+Return rows exceeding ordered quantity (capped): 31
+Clean return rows kept: 603
+Overall return rate: 9.47%

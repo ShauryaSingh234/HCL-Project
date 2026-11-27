@@ -1,0 +1,21 @@
+product_id,product_name,category,units_sold,units_returned,return_rate_pct
+1,Wireless Earbuds,Electronics,471,52,11.04
+2,Smartwatch,Electronics,367,51,13.9
+3,Phone Case,Electronics,432,19,4.4
+4,Power Bank,Electronics,395,29,7.34
+5,Bluetooth Speaker,Electronics,386,48,12.44
+6,T-Shirt,Clothing,441,60,13.61
+7,Jeans,Clothing,375,68,18.13
+8,Sneakers,Clothing,469,92,19.62
+9,Jacket,Clothing,414,66,15.94
+10,Backpack,Clothing,376,24,6.38
+11,Cookware Set,Home,428,26,6.07
+12,Bedsheet Set,Home,435,26,5.98
+13,Table Lamp,Home,393,37,9.41
+14,Water Bottle,Home,427,10,2.34
+15,Wall Clock,Home,449,39,8.69
+16,Face Cream,Beauty,407,27,6.63
+17,Shampoo,Beauty,385,28,7.27
+18,Perfume,Beauty,379,27,7.12
+19,Lipstick,Beauty,423,26,6.15
+20,Sunscreen,Beauty,415,28,6.75

@@ -1,0 +1,21 @@
+product_id,product_name,category
+1,Wireless Earbuds,Electronics
+2,Smartwatch,Electronics
+3,Phone Case,Electronics
+4,Power Bank,Electronics
+5,Bluetooth Speaker,Electronics
+6,T-Shirt,Clothing
+7,Jeans,Clothing
+8,Sneakers,Clothing
+9,Jacket,Clothing
+10,Backpack,Clothing
+11,Cookware Set,Home
+12,Bedsheet Set,Home
+13,Table Lamp,Home
+14,Water Bottle,Home
+15,Wall Clock,Home
+16,Face Cream,Beauty
+17,Shampoo,Beauty
+18,Perfume,Beauty
+19,Lipstick,Beauty
+20,Sunscreen,Beauty
